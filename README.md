@@ -2,6 +2,17 @@
 
 A web-based Inventory Management System developed using Python and Django to manage products, monitor stock levels, and track inventory value.
 
+## Screenshots
+
+### Dashboard
+![Dashboard](dashboard.png)
+
+### Add Product
+![Add Product](add_product.png)
+
+### Login
+![Login](login.png)
+
 ## Technologies Used
 
 - Python
